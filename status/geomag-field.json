@@ -1,0 +1,45 @@
+{
+ "schema": 1,
+ "product": "geomag-field",
+ "title": "The Earth's magnetic field: declination, inclination and the five intensities, WMMHR2025, monthly at 0.25\u00b0 (NOAA NCEI and BGS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-05T06:28:45Z",
+ "updated": "2026-12-01T06:41:31Z",
+ "hour": "2026-12-01T00:00:00Z",
+ "modelRun": null,
+ "source": "NOAA NCEI and the British Geological Survey",
+ "hours": [
+  "2026-12-01T00:00:00Z"
+ ],
+ "files": {
+  "decl-wmmhr.json": {
+   "bytes": 6245167,
+   "sha256": "47e81a121c5c3c31b16e96946651312c585c98fd04690bc082782b622fee9ed9"
+  },
+  "incl-wmmhr.json": {
+   "bytes": 6580850,
+   "sha256": "f69f55a8dceb6fed9889b9c1b68167ab45c13e7c624f99688ed28464cb4fb2ce"
+  },
+  "magf-wmmhr.json": {
+   "bytes": 6221008,
+   "sha256": "71b0630d6e36b95341a709c065fe8a07e47d7e98658db41f9ffde8b7a14e2a67"
+  },
+  "magh-wmmhr.json": {
+   "bytes": 6056150,
+   "sha256": "07a7cad72e4e21052dbd9321b9b1fb30188e8d8ead3890bf9aa6a18536e229b4"
+  },
+  "magx-wmmhr.json": {
+   "bytes": 6008174,
+   "sha256": "2d6797d307d7709815374885248e7a673bb4cb0dfd2ce11a38b05b4d33801d75"
+  },
+  "magy-wmmhr.json": {
+   "bytes": 5667781,
+   "sha256": "00f51298df21302de6a6042aa248dd9a9bda4feaa30309b712177c8cae38b638"
+  },
+  "magz-wmmhr.json": {
+   "bytes": 6651755,
+   "sha256": "842257f2924798982b30395299ddb0324ea2d414a4db0b05ad9a3bbdd9891120"
+  }
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "schema": 1,
+ "generated": "2026-12-05T06:28:45Z",
+ "mode": "full",
+ "fates": {
+  "geomag-field": "fresh",
+  "geomag-change": "fresh",
+  "geomag-zones": "fresh"
+ },
+ "reasons": {},
+ "built": {},
+ "withheld": {},
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {}
+}

@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "geoid",
+ "title": "The geoid's height above WGS84, WHU-CASM-UGM2025, 5 minutes (Liu, Wang and Jiang, 2026)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T06:28:55Z",
+ "began": "2026-12-26T06:28:39Z",
+ "updated": "2026-12-23T03:57:13Z",
+ "hour": "2026-09-07T00:00:00Z",
+ "modelRun": null,
+ "source": "WHU-CASM-UGM2025 (Liu, Wang and Jiang, 2026)",
+ "hours": [
+  "2026-09-07T00:00:00Z"
+ ],
+ "files": {
+  "geoid-ugm2025.json": {
+   "bytes": 4374539,
+   "sha256": "e51a9dd86457c0bda000e8cc6e14492e236d7559da3b7dd7027a6bdc4c9c60d6"
+  }
+ },
+ "tiles": {
+  "tiles-geoid-ugm2025": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "geoidlines",
+ "title": "The geoid's contour lines, every 10, 5, 2 and 1 m by zoom, in line tiles, WHU-CASM-UGM2025 (Liu, Wang and Jiang, 2026)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T06:28:55Z",
+ "began": "2026-12-26T06:28:39Z",
+ "updated": "2026-12-22T13:28:42Z",
+ "hour": "2026-09-07T00:00:00Z",
+ "modelRun": null,
+ "source": "WHU-CASM-UGM2025 (Liu, Wang and Jiang, 2026)",
+ "hours": [
+  "2026-09-07T00:00:00Z"
+ ],
+ "files": {
+  "geoidlines-ugm2025.json": {
+   "bytes": 1243,
+   "sha256": "d0287aa80881b77d7d3060dd337d7c88d2bcea904fd300d5608ad4a6fbb5d94c"
+  }
+ },
+ "trees": {
+  "land/geoidlines-ugm2025": "ab140cbec058"
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "schema": 1,
+ "generated": "2026-12-26T06:28:55Z",
+ "mode": "full",
+ "fates": {
+  "geomag-field": "fresh",
+  "geomag-change": "fresh",
+  "geomag-zones": "fresh",
+  "gravanom": "fresh",
+  "geoid": "fresh",
+  "geoidlines": "fresh",
+  "crustage": "fresh",
+  "sediment": "fresh",
+  "plates": "fresh"
+ },
+ "reasons": {},
+ "built": {},
+ "withheld": {
+  "gravanom": {},
+  "geoid": {},
+  "crustage": {},
+  "sediment": {}
+ },
+ "deploy": true,
+ "notes": [],
+ "behind": [],
+ "tile_keys": {
+  "gravanom": "gravanom-v1-d42e2feff713",
+  "geoid": "geoid-v1-0957b33d2a13",
+  "crustage": "crustage-v1-a1b244d3fb22-crustage-lesscertain-v1-317b397265d7-crustage-misfit-v1-a923f719279a",
+  "sediment": "sediment-v1-ffc9d010023d"
+ }
+}

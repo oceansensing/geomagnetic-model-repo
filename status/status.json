@@ -1,0 +1,213 @@
+{
+ "schema": 2,
+ "contract": 1,
+ "generated": "2026-12-26T06:28:55Z",
+ "mode": "full",
+ "run": {
+  "id": "51909046191",
+  "url": "https://github.com/oceansensing/geomagnetic-model-repo/actions/runs/51909046191"
+ },
+ "schedule": {
+  "crons": [
+   "17 6 * * *"
+  ],
+  "longestGapHours": 24.0
+ },
+ "products": {
+  "geomag-field": {
+   "title": "The Earth's magnetic field: declination, inclination and the five intensities, WMMHR2025, monthly at 0.25\u00b0 (NOAA NCEI and BGS)",
+   "roots": [
+    "decl-wmmhr.json",
+    "incl-wmmhr.json",
+    "magf-wmmhr.json",
+    "magh-wmmhr.json",
+    "magz-wmmhr.json",
+    "magx-wmmhr.json",
+    "magy-wmmhr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T06:28:55Z",
+   "updated": "2026-12-01T06:41:31Z",
+   "hour": "2026-12-01T00:00:00Z",
+   "modelRun": null,
+   "source": "NOAA NCEI and the British Geological Survey",
+   "hours": [
+    "2026-12-01T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 606.48,
+   "nearestOffsetHours": 606.48
+  },
+  "geomag-change": {
+   "title": "The magnetic field's yearly change: each element's secular variation, WMMHR2025, monthly at 0.25\u00b0 (NOAA NCEI and BGS)",
+   "roots": [
+    "decldot-wmmhr.json",
+    "incldot-wmmhr.json",
+    "magfdot-wmmhr.json",
+    "maghdot-wmmhr.json",
+    "magzdot-wmmhr.json",
+    "magxdot-wmmhr.json",
+    "magydot-wmmhr.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T06:28:55Z",
+   "updated": "2026-12-01T06:41:31Z",
+   "hour": "2026-12-01T00:00:00Z",
+   "modelRun": null,
+   "source": "NOAA NCEI and the British Geological Survey",
+   "hours": [
+    "2026-12-01T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 606.48,
+   "nearestOffsetHours": 606.48
+  },
+  "geomag-zones": {
+   "title": "Compass blackout and caution zones, WMM2025, monthly at 0.5\u00b0 (NOAA NCEI and BGS)",
+   "roots": [
+    "magzone-wmm.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T06:28:55Z",
+   "updated": "2026-12-01T06:41:31Z",
+   "hour": "2026-12-01T00:00:00Z",
+   "modelRun": null,
+   "source": "NOAA NCEI and the British Geological Survey",
+   "hours": [
+    "2026-12-01T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 606.48,
+   "nearestOffsetHours": 606.48
+  },
+  "gravanom": {
+   "title": "The free-air gravity anomaly at sea, WHU-CASM-UGM2025, 2.5 minutes (Liu, Wang and Jiang, 2026)",
+   "roots": [
+    "gravanom-ugm2025.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T06:28:55Z",
+   "updated": "2026-12-23T03:57:13Z",
+   "hour": "2026-09-07T00:00:00Z",
+   "modelRun": null,
+   "source": "WHU-CASM-UGM2025 (Liu, Wang and Jiang, 2026)",
+   "hours": [
+    "2026-09-07T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 2646.48,
+   "nearestOffsetHours": 2646.48
+  },
+  "geoid": {
+   "title": "The geoid's height above WGS84, WHU-CASM-UGM2025, 5 minutes (Liu, Wang and Jiang, 2026)",
+   "roots": [
+    "geoid-ugm2025.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T06:28:55Z",
+   "updated": "2026-12-23T03:57:13Z",
+   "hour": "2026-09-07T00:00:00Z",
+   "modelRun": null,
+   "source": "WHU-CASM-UGM2025 (Liu, Wang and Jiang, 2026)",
+   "hours": [
+    "2026-09-07T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 2646.48,
+   "nearestOffsetHours": 2646.48
+  },
+  "geoidlines": {
+   "title": "The geoid's contour lines, every 10, 5, 2 and 1 m by zoom, in line tiles, WHU-CASM-UGM2025 (Liu, Wang and Jiang, 2026)",
+   "roots": [
+    "geoidlines-ugm2025.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T06:28:55Z",
+   "updated": "2026-12-22T13:28:42Z",
+   "hour": "2026-09-07T00:00:00Z",
+   "modelRun": null,
+   "source": "WHU-CASM-UGM2025 (Liu, Wang and Jiang, 2026)",
+   "hours": [
+    "2026-09-07T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 2646.48,
+   "nearestOffsetHours": 2646.48
+  },
+  "crustage": {
+   "title": "Seafloor age",
+   "roots": [
+    "crustage-seton2020.json",
+    "crustage-misfit-seton2020.json",
+    "crustage-lesscertain-seton2020.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T06:28:55Z",
+   "updated": "2026-12-24T02:05:45Z",
+   "hour": "2020-09-29T00:00:00Z",
+   "modelRun": null,
+   "source": "Seton and others (2020), EarthByte",
+   "hours": [
+    "2020-09-29T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 54702.48,
+   "nearestOffsetHours": 54702.48,
+   "oldestRoot": "crustage-lesscertain-seton2020.json"
+  },
+  "sediment": {
+   "title": "Sediment thickness",
+   "roots": [
+    "sediment-globsed3.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T06:28:55Z",
+   "updated": "2026-12-24T02:05:45Z",
+   "hour": "2019-04-02T00:00:00Z",
+   "modelRun": null,
+   "source": "GlobSed version 3, Straume and others (2019), NOAA NCEI",
+   "hours": [
+    "2019-04-02T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 67806.48,
+   "nearestOffsetHours": 67806.48
+  },
+  "plates": {
+   "title": "Plate boundaries",
+   "roots": [
+    "plate-boundaries.json"
+   ],
+   "fate": "fresh",
+   "reason": null,
+   "checked": "2026-12-26T06:28:55Z",
+   "updated": "2026-12-24T03:19:40Z",
+   "hour": "2026-12-22T00:00:00Z",
+   "modelRun": null,
+   "source": "Seton and others (2020), EarthByte; Slab2, U.S. Geological Survey; Quaternary Fault and Fold Database, U.S. Geological Survey; Faults of Afghanistan (2007), U.S. Geological Survey; Ruptures of Turkey's earthquakes of 2023, U.S. Geological Survey; Ruptures of Myanmar's earthquake of 2025, U.S. Geological Survey; GEBCO_2026 Grid; Survey of the Queen Charlotte Fault (2022), U.S. Geological Survey; ANSS Comprehensive Catalog, U.S. Geological Survey",
+   "hours": [
+    "2026-12-22T00:00:00Z"
+   ],
+   "stale": false,
+   "staleCause": null,
+   "ageHours": 102.48,
+   "nearestOffsetHours": 102.48
+  }
+ }
+}

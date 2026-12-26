@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "gravanom",
+ "title": "The free-air gravity anomaly at sea, WHU-CASM-UGM2025, 2.5 minutes (Liu, Wang and Jiang, 2026)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T06:28:55Z",
+ "began": "2026-12-26T06:28:39Z",
+ "updated": "2026-12-23T03:57:13Z",
+ "hour": "2026-09-07T00:00:00Z",
+ "modelRun": null,
+ "source": "WHU-CASM-UGM2025 (Liu, Wang and Jiang, 2026)",
+ "hours": [
+  "2026-09-07T00:00:00Z"
+ ],
+ "files": {
+  "gravanom-ugm2025.json": {
+   "bytes": 3872489,
+   "sha256": "22c0f1ede9856c033ffecfaa4eb37778d170a70bf864d699b5c4c72dff2d1540"
+  }
+ },
+ "tiles": {
+  "tiles-gravanom-ugm2025": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

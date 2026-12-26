@@ -1,0 +1,19 @@
+{
+ "schema": 1,
+ "generated": "2026-12-26T06:28:24Z",
+ "mode": "full",
+ "products": {
+  "gravanom": {
+   "tile_key": "gravanom-v1-d42e2feff713"
+  },
+  "geoid": {
+   "tile_key": "geoid-v1-0957b33d2a13"
+  },
+  "crustage": {
+   "tile_key": "crustage-v1-a1b244d3fb22-crustage-lesscertain-v1-317b397265d7-crustage-misfit-v1-a923f719279a"
+  },
+  "sediment": {
+   "tile_key": "sediment-v1-ffc9d010023d"
+  }
+ }
+}

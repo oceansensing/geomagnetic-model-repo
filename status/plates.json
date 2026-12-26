@@ -1,0 +1,25 @@
+{
+ "schema": 1,
+ "product": "plates",
+ "title": "Plate boundaries",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T06:28:55Z",
+ "began": "2026-12-26T06:28:39Z",
+ "updated": "2026-12-24T03:19:40Z",
+ "hour": "2026-12-22T00:00:00Z",
+ "modelRun": null,
+ "source": "Seton and others (2020), EarthByte; Slab2, U.S. Geological Survey; Quaternary Fault and Fold Database, U.S. Geological Survey; Faults of Afghanistan (2007), U.S. Geological Survey; Ruptures of Turkey's earthquakes of 2023, U.S. Geological Survey; Ruptures of Myanmar's earthquake of 2025, U.S. Geological Survey; GEBCO_2026 Grid; Survey of the Queen Charlotte Fault (2022), U.S. Geological Survey; ANSS Comprehensive Catalog, U.S. Geological Survey",
+ "hours": [
+  "2026-12-22T00:00:00Z"
+ ],
+ "files": {
+  "plate-boundaries.json": {
+   "bytes": 6204,
+   "sha256": "8c74b095ca0c28f6787e71825af0cdfdb71d7b1d1f7d01a068dafef3ac06424a"
+  }
+ },
+ "trees": {
+  "land/plate-boundaries": "35f93868d860"
+ }
+}

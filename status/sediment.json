@@ -1,0 +1,28 @@
+{
+ "schema": 1,
+ "product": "sediment",
+ "title": "Sediment thickness",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2026-12-26T06:28:55Z",
+ "began": "2026-12-26T06:28:39Z",
+ "updated": "2026-12-24T02:05:45Z",
+ "hour": "2019-04-02T00:00:00Z",
+ "modelRun": null,
+ "source": "GlobSed version 3, Straume and others (2019), NOAA NCEI",
+ "hours": [
+  "2019-04-02T00:00:00Z"
+ ],
+ "files": {
+  "sediment-globsed3.json": {
+   "bytes": 4591481,
+   "sha256": "fb5e6027a45ce23a77ff0337837ec9ff6227817aa2be91a6a60ef363e64f0f74"
+  }
+ },
+ "tiles": {
+  "tiles-sediment-globsed3": {
+   "state": "kept",
+   "reason": null
+  }
+ }
+}

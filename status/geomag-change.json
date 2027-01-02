@@ -1,0 +1,46 @@
+{
+ "schema": 1,
+ "product": "geomag-change",
+ "title": "The magnetic field's yearly change: each element's secular variation, WMMHR2025, monthly at 0.25\u00b0 (NOAA NCEI and BGS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T06:28:56Z",
+ "began": "2027-01-02T06:28:33Z",
+ "updated": "2027-01-01T06:31:20Z",
+ "hour": "2027-01-01T00:00:00Z",
+ "modelRun": null,
+ "source": "NOAA NCEI and the British Geological Survey",
+ "hours": [
+  "2027-01-01T00:00:00Z"
+ ],
+ "files": {
+  "decldot-wmmhr.json": {
+   "bytes": 6670619,
+   "sha256": "a1d0cbd529e1beccec7ff3db8d889eb1f3b92d68985ddb67a888f7583ba8f8a3"
+  },
+  "incldot-wmmhr.json": {
+   "bytes": 6490184,
+   "sha256": "c438e2665ad33d8c025a338eb03efc33106fb2ea9df7e5d22cc01be1737c107a"
+  },
+  "magfdot-wmmhr.json": {
+   "bytes": 5540765,
+   "sha256": "888b2f756fdda182db3063e6846482b1fc7c540567d7b0d48454feabcb5f6955"
+  },
+  "maghdot-wmmhr.json": {
+   "bytes": 5219684,
+   "sha256": "7017beed9a7744f0820030528b15c9c03e556da9d861bf1d2efc6cd3b0711065"
+  },
+  "magxdot-wmmhr.json": {
+   "bytes": 5374400,
+   "sha256": "ecbadd9369070691d9dce7174168d3281c146966c5b0abfcf00d6baaea6eb053"
+  },
+  "magydot-wmmhr.json": {
+   "bytes": 5348619,
+   "sha256": "7873dac87836f59fce4a5c1f52e63d689089ed0597589b979f0e214a84c0e93d"
+  },
+  "magzdot-wmmhr.json": {
+   "bytes": 5302011,
+   "sha256": "9ce4d69ba82d2efc61dacaa4ab86ee665967f95ca5bec01f48381a7d961a94c8"
+  }
+ }
+}

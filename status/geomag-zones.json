@@ -1,0 +1,22 @@
+{
+ "schema": 1,
+ "product": "geomag-zones",
+ "title": "Compass blackout and caution zones, WMM2025, monthly at 0.5\u00b0 (NOAA NCEI and BGS)",
+ "fate": "fresh",
+ "reason": null,
+ "checked": "2027-01-02T06:28:56Z",
+ "began": "2027-01-02T06:28:36Z",
+ "updated": "2027-01-01T06:31:20Z",
+ "hour": "2027-01-01T00:00:00Z",
+ "modelRun": null,
+ "source": "NOAA NCEI and the British Geological Survey",
+ "hours": [
+  "2027-01-01T00:00:00Z"
+ ],
+ "files": {
+  "magzone-wmm.json": {
+   "bytes": 1226168,
+   "sha256": "b74131dece080f74db993485778223c69701a47e6dc4077f7c721f9781d9e528"
+  }
+ }
+}
